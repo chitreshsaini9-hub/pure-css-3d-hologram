@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure CSS 3D Hologram Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1 class="title">System Core Achives</h1>
+
+
+
+    <input type="radio" name="cube-nav" id="radio-front" checked>
+    <input type="radio" name="cube-nav" id="radio-right">  
+    <input type="radio" name="cube-nav" id="radio-back"> 
+    <input type="radio" name="cube-nav" id="radio-left"> 
+
+    <div class="scene">
+        <div class="floater">
+            <div class="cube">
+
+
+                <div class="face front">
+                    <h2>Panel 1</h2>
+                    <p>Welcome to the completely JS-free 3D environment.</p>
+                    <div class="nav-container">
+                        <label for="radio-left" class="nav-btn">Prev</label>
+                        <label for="radio-right" class="nav-btn">Next</label>
+                    </div>
+                </div>
+
+
+
+
+                <div class="face right">
+                    <h2>Panel 2</h2>
+                    <p>Advance CSS rotations place this panel at exactly 90 degrees.</p>
+                    <div class="nav-container">
+                        <label for="radio-front" class="nav-btn">Prev</label>
+                        <label for="radio-back" class="nav-btn">Next</label>
+                    </div>
+                </div>
+
+
+
+                <div class="face back">
+                    <h2>Panel 3</h2>
+                    <p>The state is maintained via the HTML Checkbox Hack.</p>
+                    <div class="nav-container">
+                        <label for="radio-right" class="nav-btn">Prev</label>
+                        <label for="radio-left" class="nav-btn">Next</label>
+                    </div>
+                </div>
+
+
+
+                <div class="face left">
+                    <h2>Panel-4</h2>
+                    <p>Clicking Next Seamlessly returns you to the start.</p>
+                    <div class="nav-container">
+                        <label for="radio-back" class="nav-btn">Prev</label>
+                        <label for="radio-front" class="nav-btn">Next</label>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="floor"></div>
+    </div>
+
+
+</body>
+</html>
